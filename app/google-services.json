@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "723574852355",
+    "project_id": "arogya-sahaya-4eb4f",
+    "storage_bucket": "arogya-sahaya-4eb4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723574852355:android:ee22834dca78cdbf4b7736",
+        "android_client_info": {
+          "package_name": "com.example.arogya_sahaya_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "723574852355-rkkvv9jetihsiehfvi2r972fcjl25jhk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.arogya_sahaya_app",
+            "certificate_hash": "52c53b0034c484be2d59eeeffdd0df4cd6d2119b"
+          }
+        },
+        {
+          "client_id": "723574852355-6c8dvo4a4r9c1oq0n7190v52321op14r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqhweflEiBmXUTw1KHbePDBwoE1AzdMU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "723574852355-6c8dvo4a4r9c1oq0n7190v52321op14r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
